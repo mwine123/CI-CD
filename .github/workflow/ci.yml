@@ -1,0 +1,14 @@
+name: My First CI Pipeline
+on:
+  push:
+    branches:
+      - main 
+jobs:
+  test: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: print
+        run: echo "Starting CI pipeline"
+        
+      - name: completion message
+        run: echo "CI pipeline completed successfully"
